@@ -16,7 +16,6 @@ We have prepared a detailed PDF presentation highlighting:
 
 **[[Presentation Slides](https://docs.google.com/presentation/d/1GnCwNBUbfbVy6YuJVZnTshVgTrTOX0xTc51mM-0WqBY/edit?slide=id.p10#slide=id.p10)]**
 
-_(Example: Upload `Presentation.pdf` to the GitHub repository and link it here.)_
 
 ---
 
