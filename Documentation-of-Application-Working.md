@@ -30,7 +30,16 @@ Working functionality of the **FashionThief** application, based on live tests b
 - Added a new outfit image after initial login.
 - Confirmed automatic update of history and feed after a new analysis was performed.
 
-> 📸 _(Insert a screenshot showing Crispino's new upload and feed update.)_
+1. Initial Page
+![image](https://github.com/user-attachments/assets/c322e2ce-7c1f-477a-8580-464b12aa7708)
+2. Upload Image Dropdown
+![image](https://github.com/user-attachments/assets/40ef0426-9eae-467b-bd91-7ecf83166279)
+3. Analyze Outfit appears after uploading image.
+![image](https://github.com/user-attachments/assets/aa4254b0-cb9e-4283-bcc9-437cd4248192)
+4. Results Page with Premium and Affordable options.
+![image](https://github.com/user-attachments/assets/d0d64573-1271-4665-9d6f-63d4112f3638)
+5. Going Back to Feed will list all previous outfits uploaded by user.
+![image](https://github.com/user-attachments/assets/2b7fe4e8-7e4c-451d-ae51-d1d055342f8d)
 
 ---
 
