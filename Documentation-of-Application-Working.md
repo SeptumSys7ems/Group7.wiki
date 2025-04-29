@@ -61,7 +61,7 @@ Working functionality of the **FashionThief** application, based on live tests b
   - Premium and affordable product recommendations
   - Timestamps and user metadata
 
-> 📸 _(Insert a Firestore screenshot showing stored document structure: user ID, detected items, options.)_
+![image](https://github.com/user-attachments/assets/47e0c924-40de-4c76-b922-91798405bce8)
 
 ---
 
