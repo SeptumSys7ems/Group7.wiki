@@ -72,7 +72,7 @@ Working functionality of the **FashionThief** application, based on live tests b
 - Each uploaded image sent to Vision API.
 - Successfully detected labels like "shirt," "pants," "sneakers," etc.
 
-> 📸 _(Insert screenshot of Vision API debug console or API response.)_
+![image](https://github.com/user-attachments/assets/888c89aa-e4eb-4ecb-82f2-c59817b29277)
 
 ---
 
@@ -81,7 +81,7 @@ Working functionality of the **FashionThief** application, based on live tests b
 - Each detection set (labels + objects) used as prompt for Gemini API.
 - Gemini returned structured JSON with alternative clothing options.
 
-> 📸 _(Insert screenshot showing Gemini API response in debug console.)_
+![image](https://github.com/user-attachments/assets/ce783fe4-fbb7-457d-90a8-cbd5ea1533de)
 
 ---
 
