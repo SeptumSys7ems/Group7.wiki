@@ -11,9 +11,18 @@ Working functionality of the **FashionThief** application, based on live tests b
 ### Arthur (Kronaeon)
 - Uploaded a fashion image via Dragging into the upload area.
 - Successfully received outfit analysis and affordable alternatives.
-- Posted the results to the community feed.
+- Results in clickable links
+**Dragging File:**
+![Screenshot 2025-04-29 at 2 51 41 AM](https://github.com/user-attachments/assets/a095f90e-4333-4b23-af23-b4d060fb41af)
+**Uploaded:**
+![Screenshot 2025-04-29 at 2 50 14 AM](https://github.com/user-attachments/assets/75b77188-f26b-4f13-b655-65a7b0cd7c8d)
+**Processed (analysis and affordable alternatives):**
+![Screenshot 2025-04-29 at 2 49 21 AM](https://github.com/user-attachments/assets/a2c649c8-8749-418c-89e6-d4245f0909de)
+![Screenshot 2025-04-29 at 2 49 11 AM](https://github.com/user-attachments/assets/492022ca-6000-4361-9417-88494ef9148b)
+**Product:**
+![image](https://github.com/user-attachments/assets/5b9a81ab-20c7-4176-870b-c1d6e53a8040)
 
-> 📸 _(Insert a screenshot of Arthur’s analysis result page here.)_
+
 
 ---
 
