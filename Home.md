@@ -15,6 +15,8 @@ It's up right now, get ready to steal his look:
 
 <img width="522" alt="Screenshot 2025-04-29 at 9 10 06 AM" src="https://github.com/user-attachments/assets/a24ba257-f67f-45cc-af0e-2ae3ee831937" />
 
+<img width="986" alt="Screenshot 2025-04-29 at 9 18 47 AM" src="https://github.com/user-attachments/assets/ba7062f6-044d-45ba-910c-cf64fca425ed" />
+
 
 
 ---
