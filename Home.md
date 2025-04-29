@@ -38,98 +38,103 @@ The application leverages:
 
 ## 📂 Repo Structure
 
-.
-├── FashionThief
-│   ├── backend
-│   │   ├── Dockerfile
-│   │   ├── app.yaml
-│   │   ├── docker-compose.txt
-│   │   ├── env.yaml
-│   │   ├── middleware
-│   │   │   └── auth.js
-│   │   ├── node_modules
-│   │   ├── package-lock.json
-│   │   ├── package.json
-│   │   ├── routes
-│   │   │   ├── analysis.js
-│   │   │   ├── auth.js
-│   │   │   ├── photos.js
-│   │   │   └── upload.js
-│   │   ├── server.js
-│   │   ├── services
-│   │   │   ├── creds.json
-│   │   │   ├── gemini.js
-│   │   │   └── vision.js
-│   │   ├── t.env
-│   │   └── uploads
-│   ├── fashion-lookup
-│   │   ├── README.md
-│   │   ├── app.yaml
-│   │   ├── node_modules
-│   │   ├── package-lock.json
-│   │   ├── package.json
-│   │   ├── public
-│   │   │   ├── favicon.ico
-│   │   │   ├── index.html
-│   │   │   ├── logo192.png
-│   │   │   ├── logo512.png
-│   │   │   ├── manifest.json
-│   │   │   └── robots.txt
-│   │   ├── src
-│   │   │   ├── App.css
-│   │   │   ├── App.js
-│   │   │   ├── App.test.js
-│   │   │   ├── assets
-│   │   │   │   ├── FashionLogo.js
-│   │   │   │   └── logoR.png
-│   │   │   ├── components
-│   │   │   │   ├── GooglePhotosPicker.js
-│   │   │   │   ├── aboutpage.css
-│   │   │   │   ├── aboutpage.js
-│   │   │   │   ├── contactpage.css
-│   │   │   │   ├── contactpage.js
-│   │   │   │   ├── dashboard.css
-│   │   │   │   ├── dashboard.js
-│   │   │   │   ├── feedpage.css
-│   │   │   │   ├── feedpage.js
-│   │   │   │   ├── history.css
-│   │   │   │   ├── history.js
-│   │   │   │   ├── imageupload.css
-│   │   │   │   ├── imageupload.js
-│   │   │   │   ├── login.css
-│   │   │   │   ├── login.js
-│   │   │   │   ├── mainlayout.css
-│   │   │   │   ├── mainlayout.js
-│   │   │   │   ├── navbar.css
-│   │   │   │   ├── navbar.js
-│   │   │   │   ├── photoPicker.js
-│   │   │   │   ├── post.css
-│   │   │   │   ├── post.js
-│   │   │   │   ├── profilepage.css
-│   │   │   │   ├── profilepage.js
-│   │   │   │   ├── results.css
-│   │   │   │   └── results.js
-│   │   │   ├── contexts
-│   │   │   │   └── AuthContext.js
-│   │   │   ├── firebase.js
-│   │   │   ├── index.css
-│   │   │   ├── index.js
-│   │   │   ├── logo.svg
-│   │   │   ├── reportWebVitals.js
-│   │   │   ├── services
-│   │   │   │   ├── ap.js.dw
-│   │   │   │   ├── api.js
-│   │   │   │   └── apio.js.dw
-│   │   │   └── setupTests.js
-│   │   └── t.env
-│   ├── firebase.json
-│   ├── firestore.indexes.json
-│   ├── firestore.rules
-│   ├── public
-│   │   └── index.html
-│   ├── storage.rules
-│   └── treeStructure.txt
+<pre>
+```
+.  
+├── FashionThief  
+│   ├── backend  
+│   │   ├── Dockerfile  
+│   │   ├── app.yaml  
+│   │   ├── docker-compose.txt  
+│   │   ├── env.yaml  
+│   │   ├── middleware  
+│   │   │   └── auth.js  
+│   │   ├── node_modules  
+│   │   ├── package-lock.json  
+│   │   ├── package.json  
+│   │   ├── routes  
+│   │   │   ├── analysis.js  
+│   │   │   ├── auth.js  
+│   │   │   ├── photos.js  
+│   │   │   └── upload.js  
+│   │   ├── server.js  
+│   │   ├── services  
+│   │   │   ├── creds.json  
+│   │   │   ├── gemini.js  
+│   │   │   └── vision.js  
+│   │   ├── t.env  
+│   │   └── uploads  
+│   ├── fashion-lookup  
+│   │   ├── README.md  
+│   │   ├── app.yaml  
+│   │   ├── node_modules  
+│   │   ├── package-lock.json  
+│   │   ├── package.json  
+│   │   ├── public  
+│   │   │   ├── favicon.ico  
+│   │   │   ├── index.html  
+│   │   │   ├── logo192.png  
+│   │   │   ├── logo512.png  
+│   │   │   ├── manifest.json  
+│   │   │   └── robots.txt  
+│   │   ├── src  
+│   │   │   ├── App.css  
+│   │   │   ├── App.js  
+│   │   │   ├── App.test.js  
+│   │   │   ├── assets  
+│   │   │   │   ├── FashionLogo.js  
+│   │   │   │   └── logoR.png  
+│   │   │   ├── components  
+│   │   │   │   ├── GooglePhotosPicker.js  
+│   │   │   │   ├── aboutpage.css  
+│   │   │   │   ├── aboutpage.js  
+│   │   │   │   ├── contactpage.css  
+│   │   │   │   ├── contactpage.js  
+│   │   │   │   ├── dashboard.css  
+│   │   │   │   ├── dashboard.js  
+│   │   │   │   ├── feedpage.css  
+│   │   │   │   ├── feedpage.js  
+│   │   │   │   ├── history.css  
+│   │   │   │   ├── history.js  
+│   │   │   │   ├── imageupload.css  
+│   │   │   │   ├── imageupload.js  
+│   │   │   │   ├── login.css  
+│   │   │   │   ├── login.js  
+│   │   │   │   ├── mainlayout.css  
+│   │   │   │   ├── mainlayout.js  
+│   │   │   │   ├── navbar.css  
+│   │   │   │   ├── navbar.js  
+│   │   │   │   ├── photoPicker.js  
+│   │   │   │   ├── post.css  
+│   │   │   │   ├── post.js  
+│   │   │   │   ├── profilepage.css  
+│   │   │   │   ├── profilepage.js  
+│   │   │   │   ├── results.css  
+│   │   │   │   └── results.js  
+│   │   │   ├── contexts  
+│   │   │   │   └── AuthContext.js  
+│   │   │   ├── firebase.js  
+│   │   │   ├── index.css  
+│   │   │   ├── index.js  
+│   │   │   ├── logo.svg  
+│   │   │   ├── reportWebVitals.js  
+│   │   │   ├── services  
+│   │   │   │   ├── ap.js.dw  
+│   │   │   │   ├── api.js  
+│   │   │   │   └── apio.js.dw  
+│   │   │   └── setupTests.js  
+│   │   └── t.env  
+│   ├── firebase.json  
+│   ├── firestore.indexes.json  
+│   ├── firestore.rules  
+│   ├── public  
+│   │   └── index.html  
+│   ├── storage.rules  
+│   └── treeStructure.txt  
 └── treeStructure.txt
+```
+</pre>
+
 
 17 directories, 75 files
 
