@@ -49,7 +49,7 @@ Working functionality of the **FashionThief** application, based on live tests b
 - Selected the image from the Photos API.
 - Confirmed that the new photo was analyzed without previous duplication.
 
-> 📸 _(Insert a screenshot showing Google Photos selection process.)_
+![image](https://github.com/user-attachments/assets/a2a361d7-b5d0-4ecf-84d9-85e690606b2d)
 
 ---
 
