@@ -3,13 +3,28 @@ Description of Development Should include: Screen shot showing history of commit
 ---
 ## Commit History
 
-insert screenshot
+* Overall commits
+![image](https://github.com/user-attachments/assets/23348d47-d6fe-4350-87e8-3eece3d78163)
+
+* Commit History not including integrations from exercises
+![image](https://github.com/user-attachments/assets/cc9d2167-4f05-48a1-b176-da3e3efe18bb)
+
 
 ---
 
 ## Issue Board 
+1. Initial Project Board
+![image](https://github.com/user-attachments/assets/68df3670-eee9-42b6-a468-cceaf2839d2f)
+2. Board after doing in class vision exercise
+![image](https://github.com/user-attachments/assets/4d73767c-09ce-4dd8-a79f-43ab47bf5d64)
+3. Board after spring break
+![image](https://github.com/user-attachments/assets/007c66b3-51fe-4289-9ec6-39f8252052f6)
+4. Board week before due date
+![image](https://github.com/user-attachments/assets/5523bc5a-ef33-4cda-997c-1c3b0b8bcfa2)
+5. Weekend before due date
+![image](https://github.com/user-attachments/assets/7a40cb51-1d49-4404-8a06-fc77ee42f04f)
 
-insert 5 screenshots
+
 
 ---
 ## Major Code Files
