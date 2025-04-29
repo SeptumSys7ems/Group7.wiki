@@ -97,6 +97,21 @@ Working functionality of the **FashionThief** application, based on live tests b
 
 ---
 
+## Issues Board:
+
+<img width="1270" alt="Screenshot 2025-04-29 at 9 47 07 AM" src="https://github.com/user-attachments/assets/5969ac06-b9c6-4251-99f0-977585a84bdb" />
+
+
+### Example Fixes:
+
+**Fixes are linked through their commit link, and the issues are closed.**
+<img width="979" alt="Screenshot 2025-04-29 at 9 47 42 AM" src="https://github.com/user-attachments/assets/d19134ed-0d71-424c-862b-391d37786205" />
+
+**Some Fixes require multiple implementations, and can only be partially patched at times:**
+<img width="754" alt="Screenshot 2025-04-29 at 9 45 08 AM" src="https://github.com/user-attachments/assets/3d4ad3a5-f95d-4f10-b7d9-544ec2855d5f" />
+
+---
+
 ## Conclusion
 The FashionThief application has been thoroughly tested across different users and scenarios. All functionalities — uploading, analyzing, retrieving alternatives, posting, and storing to database — are working as intended.
 
