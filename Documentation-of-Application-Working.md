@@ -1,1 +1,86 @@
-SHOW A SEPERATE SCREEN SHOT showing results for each user in your team (minimum 2 people must be demonstrated) SHOW A SCREEN SHOT after adding a new image to the facebook account and the resulting change in output when running the Application Screenshots of the data stored in "Google Database" Screenshots showing how the application uses the Google Vision API and what calls are made and example of returned results
+#### SHOW A SEPERATE SCREEN SHOT showing results for each user in your team (minimum 2 people must be demonstrated) SHOW A SCREEN SHOT after adding a new image to the facebook account and the resulting change in output when running the Application Screenshots of the data stored in "Google Database" Screenshots showing how the application uses the Google Vision API and what calls are made and example of returned results
+
+----
+
+# Demonstration
+
+Working functionality of the **FashionThief** application, based on live tests by different team members.
+
+## Team Member Demonstrations
+
+### Arthur (Kronaeon)
+- Uploaded a fashion image via Dragging into the upload area.
+- Successfully received outfit analysis and affordable alternatives.
+- Posted the results to the community feed.
+
+> 📸 _(Insert a screenshot of Arthur’s analysis result page here.)_
+
+---
+
+### Praveen (praveenbhandari)
+- Uploaded an outfit image manually from local storage.
+- Verified correct detection of clothing categories using Vision API.
+- Viewed premium and budget alternatives on the results page.
+
+> 📸 _(Insert a screenshot of Praveen’s analysis result page here.)_
+
+---
+
+### Crispino (Onipsirc)
+- Added a new outfit image after initial login.
+- Confirmed automatic update of history and feed after a new analysis was performed.
+
+> 📸 _(Insert a screenshot showing Crispino's new upload and feed update.)_
+
+---
+
+## Uploading New Images to Social Network X (Google Photos)
+
+- Uploaded a **new outfit photo** via Google Photos Picker.
+- Selected the image from the Photos API.
+- Confirmed that the new photo was analyzed without previous duplication.
+
+> 📸 _(Insert a screenshot showing Google Photos selection process.)_
+
+---
+
+## Example Database Storage View (Firestore)
+
+- Saved results for each analysis in Firestore:
+  - Original uploaded image URL
+  - Detected clothing items
+  - Premium and affordable product recommendations
+  - Timestamps and user metadata
+
+> 📸 _(Insert a Firestore screenshot showing stored document structure: user ID, detected items, options.)_
+
+---
+
+## API Usage Demonstrations
+
+### Vision API
+
+- Each uploaded image sent to Vision API.
+- Successfully detected labels like "shirt," "pants," "sneakers," etc.
+
+> 📸 _(Insert screenshot of Vision API debug console or API response.)_
+
+---
+
+### Gemini API
+
+- Each detection set (labels + objects) used as prompt for Gemini API.
+- Gemini returned structured JSON with alternative clothing options.
+
+> 📸 _(Insert screenshot showing Gemini API response in debug console.)_
+
+---
+
+## Conclusion
+The FashionThief application has been thoroughly tested across different users and scenarios. All functionalities — uploading, analyzing, retrieving alternatives, posting, and storing to database — are working as intended.
+
+---
+
+
+
+
