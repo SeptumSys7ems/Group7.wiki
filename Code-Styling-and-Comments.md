@@ -82,6 +82,6 @@ const sanitizedName = path.basename(uploadedFile.name);
 
 
 ## Developer Note
-The commit 560a421f ("Add code comments") by Crispino Madamba formally introduced the bulk of structured documentation.
-The vast majority of code comments were then done by Jessie.
+_The commit 560a421f ("Add code comments") by Crispino Madamba formally introduced the bulk of structured documentation._
+_The vast majority of code comments were then done by Jessie._
 
