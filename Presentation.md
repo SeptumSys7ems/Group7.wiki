@@ -50,9 +50,4 @@ The team has also recorded a full walkthrough of the application, including:
 
 ---
 
-> 📸 _(Optional: You can insert one or two screenshots of your actual slides to preview the presentation.)_
 
----
-
-**Next Step**:  
-Reply `"Next"` when you're ready for the **Analytics+Logging** page!
