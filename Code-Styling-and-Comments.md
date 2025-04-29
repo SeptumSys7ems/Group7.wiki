@@ -72,17 +72,14 @@ const sanitizedName = path.basename(uploadedFile.name);
 
 ### 📂 Commented Files Snapshot
 
+|File|Commented?|Notes|
+|---|---|---|
+|`/backend/routes/analysis.js`|✅|Documented all Vision and Gemini API calls|
+|`/services/vision.js`|✅|Added error logging and fallback code comments|
+|`/services/gemini.js`|✅|Explained parsing and error handling|
+|`/frontend/components/*`|✅|Comments above each React hook or complex section|
+|`/server.js`|✅|Comments added for middleware, error handling, and routing logic|
 
-<html><head></head><body>
-File | Commented? | Notes
--- | -- | --
-/backend/routes/analysis.js | ✅ | Documented all Vision and Gemini API calls
-/services/vision.js | ✅ | Added error logging and fallback code comments
-/services/gemini.js | ✅ | Explained parsing and error handling
-/frontend/components/* | ✅ | Comments above each React hook or complex section
-/server.js | ✅ | Comments added for middleware, error handling, and routing logic
-di
-</body></html>
 
 ## Developer Note
 The commit 560a421f ("Add code comments") by Crispino Madamba formally introduced the bulk of structured documentation.
