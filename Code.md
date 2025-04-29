@@ -81,7 +81,7 @@ The project is organized into two main parts: **Backend** and **Frontend**.
 3. Acquired a Gemini API key for AI-powered recommendations
 
 ### Developer Note
-_The commit: 57fedea8 ("Refactor: Transform FashionThief from utility tool to social platform with enhanced UI/UX, security, and reliability") by Arthur Dean implemented the vast majority of the API's._
+_The commit: [57fedea8](https://github.com/jaskirat12/CS651-Group7/commit/57fedea895a4c4b5329fff82017228fe44100149) ("Refactor: Transform FashionThief from utility tool to social platform with enhanced UI/UX, security, and reliability") by Arthur Dean implemented the vast majority of the API's._
 
 
 ## Reminder
