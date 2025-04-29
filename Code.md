@@ -8,7 +8,7 @@ An Overview of the code structure.
 
 You can find the complete codebase, including frontend, backend, and deployment scripts, at:
 
-**[Repository URL](https://github.com/SeptumSys7ems/Group7)**:  
+**[Repository URL](https://github.com/SeptumSys7ems/Group7)**:
 
 ---
 
@@ -80,7 +80,9 @@ The project is organized into two main parts: **Backend** and **Frontend**.
 2. Granted Vision API access permissions to the Firebase service account
 3. Acquired a Gemini API key for AI-powered recommendations
 
-[fixed in commit: 57fedea8]
+### Developer Note
+_The commit: 57fedea8 ("Refactor: Transform FashionThief from utility tool to social platform with enhanced UI/UX, security, and reliability") by Arthur Dean implemented the vast majority of the API's._
+
 
 ## Reminder
 
