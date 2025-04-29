@@ -66,8 +66,8 @@ Traffic statistics (Google Analytics dashboard)
 Logged API call examples
 Findings from backend logs
 
-[Insert Link to Analytics_Report.pdf Here]
 
+[analytics.pdf](https://github.com/user-attachments/files/19963889/analytics.pdf)
 
 
 
