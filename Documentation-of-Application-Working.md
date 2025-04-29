@@ -23,6 +23,10 @@ Working functionality of the **FashionThief** application, based on live tests b
 ![image](https://github.com/user-attachments/assets/5b9a81ab-20c7-4176-870b-c1d6e53a8040)
 
 
+##### This all results in the changes homepage!
+
+![image](https://github.com/user-attachments/assets/619a8f9c-862e-46c6-af78-47aa18977748)
+
 
 ---
 
