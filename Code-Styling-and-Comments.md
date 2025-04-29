@@ -22,6 +22,7 @@ function handleUpload() {
   setUploading(true);
   setError('');
 }
+```
 
 🧼 Linting and Formatting
 **Linting**: ESLint with Airbnb-style rules (modified for React)
