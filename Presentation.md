@@ -28,7 +28,7 @@ The team has also recorded a full walkthrough of the application, including:
 - Viewing personal and community feeds
 - Database and backend validation
 
-**[[Insert Link to YouTube Video Here](https://www.youtube.com/watch?v=0bY8zwY-PhY)]**  
+**[[YouTube Video](https://www.youtube.com/watch?v=0bY8zwY-PhY)]**  
 
 
 ---
