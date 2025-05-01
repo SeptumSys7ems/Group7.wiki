@@ -36,6 +36,13 @@ The application leverages:
 - Google Photos integration for photo picking
 - Hosted on Google Cloud Platform
 
+
+### Structure:
+
+![websystem-min (1)](https://github.com/user-attachments/assets/a5686a75-3569-417b-bd6d-21f268107427)
+
+
+
 ---
 
 ## 📂 Repo Structure
