@@ -8,6 +8,7 @@ This is the official wiki for our CS651 Project 2 submission.
 
 ---
 
+
 ## 🌐 Live Deployed App
 > [Fashion Lookup Web App](https://frontend-dot-fashionthief-a6f61.uc.r.appspot.com/results/Sd5uHDzappFCGQ6ySitW)  
 
@@ -40,7 +41,7 @@ The application leverages:
 ### Structure:
 
 ![websystem-min (1)](https://github.com/user-attachments/assets/a5686a75-3569-417b-bd6d-21f268107427)
-
+![sysdiag](https://github.com/user-attachments/assets/527244c2-8aec-41ba-80a6-68b5763d9c3e)
 
 
 ---
