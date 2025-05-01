@@ -67,7 +67,7 @@ Logged API call examples
 Findings from backend logs
 
 
-[[analytics.pdf](https://drive.google.com/file/d/1593XC7mW5I3PJ6OhX49WrPLTPLmgfOH9/view?usp=sharing)]
+[[analytics.pdf](https://drive.google.com/file/d/1nw9xzIGhBc8ant77guGupZOuzs6cYJea/view?usp=sharing)]
 
 
 
