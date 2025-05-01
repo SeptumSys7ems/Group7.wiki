@@ -40,7 +40,7 @@ The application leverages:
 
 ### Structure:
 
-![websystem-min (1)](https://github.com/user-attachments/assets/a5686a75-3569-417b-bd6d-21f268107427)
+<!--- ![websystem-min (1)](https://github.com/user-attachments/assets/a5686a75-3569-417b-bd6d-21f268107427) -->
 ![sysdiag](https://github.com/user-attachments/assets/527244c2-8aec-41ba-80a6-68b5763d9c3e)
 
 
